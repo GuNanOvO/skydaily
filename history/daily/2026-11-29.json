@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "data": {
+    "tasks": [
+      {
+        "number": 1,
+        "text": "在水母上回复能量",
+        "keyword": "水母位置"
+      },
+      {
+        "number": 2,
+        "text": "净化10株黑暗植物",
+        "keyword": "净化黑暗植物"
+      },
+      {
+        "number": 3,
+        "text": "向一位朋友招手",
+        "keyword": null
+      },
+      {
+        "number": 4,
+        "text": "前往禁阁重温礼貌学者的回忆",
+        "keyword": "礼貌学者路线"
+      }
+    ],
+    "taskDetails": [
+      {
+        "keyword": "水母位置",
+        "title": "每日任务－在水母上恢复能量",
+        "sections": [
+          {
+            "label": "位置",
+            "text": "密林遗迹(水母图)"
+          },
+          {
+            "label": "步骤",
+            "text": "密林遗迹后往前飞，来到终点图前的雨亭，点亮蜡烛即可召唤出一排水母"
+          },
+          {
+            "label": "注意",
+            "text": "几乎消耗完能量后再跳上水母会更容易完成任务哦"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/20ab602b08dc7bbc7543ab97.webp",
+          "https://skydaily.nankki.com/history/media/4c6c0134eed11351ab03141b.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "位置：密林遗迹(水母图)\n步骤：密林遗迹后往前飞，来到终点图前的雨亭，点亮蜡烛即可召唤出一排水母\n注意：几乎消耗完能量后再跳上水母会更容易完成任务哦"
+      },
+      {
+        "keyword": "净化黑暗植物",
+        "title": "每日任务－净化10株黑暗植物",
+        "sections": [
+          {
+            "label": "1.地点",
+            "text": "在雨林与暮土 比较容易找到"
+          },
+          {
+            "label": "2.净化",
+            "text": "黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/a1d2eeb42dac5e4e5b9257e9.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "1.地点： 在雨林与暮土 比较容易找到\n2.净化： 黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。"
+      },
+      {
+        "keyword": "礼貌学者路线",
+        "title": "禁阁·礼貌学者",
+        "sections": [
+          {
+            "label": "先祖位置",
+            "text": "来到禁阁的第三层 后，飞到远处飘浮石板上，先祖就在浮石上等候~\n（找不到先祖时，可留意下是否其他旅人正在收集）"
+          },
+          {
+            "label": "视频攻略",
+            "text": ""
+          },
+          {
+            "label": "点击查看",
+            "text": "如何前往禁阁第三层"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/4b0cca17c35813761bc31494.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "先祖位置： 来到禁阁的第三层 后，飞到远处飘浮石板上，先祖就在浮石上等候~\n（找不到先祖时，可留意下是否其他旅人正在收集）\n视频攻略：\n点击查看：如何前往禁阁第三层"
+      },
+      {
+        "keyword": "季节蜡烛探索指南",
+        "title": "季节蜡烛探索指南",
+        "sections": [],
+        "images": [],
+        "videos": [],
+        "links": [
+          "https://h5.ds.163.com/v1/6ad585a083a764003172a423/"
+        ],
+        "text": ""
+      },
+      {
+        "keyword": "小精灵的旅行",
+        "title": "下一站？小精灵也不知道！",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "“小精灵的旅行团，现在出发！”\n“等等，目的地还没定呢！”\n“不如就用抽签来决定吧~”\n在下方用手机截图 动图，即可获取与小精灵的旅行关键词～"
+          }
+        ],
+        "images": [],
+        "videos": [],
+        "links": [],
+        "text": "“小精灵的旅行团，现在出发！”\n“等等，目的地还没定呢！”\n“不如就用抽签来决定吧~”\n在下方用手机截图 动图，即可获取与小精灵的旅行关键词～"
+      }
+    ],
+    "weather": {
+      "text": "今日将会有灼热碎片坠落在秘密花园",
+      "images": [
+        "https://skydaily.nankki.com/history/media/1373e7658364a2553b8bff75.webp",
+        "https://skydaily.nankki.com/history/media/b487f910a0d17d524e2d3e99.webp",
+        "https://skydaily.nankki.com/history/media/cd2dd76b6ded4b61094bc61e.webp",
+        "https://skydaily.nankki.com/history/media/0e81d64a02ae5802ecff9cdf.webp",
+        "https://skydaily.nankki.com/history/media/94ae7ae6828e412df2b96076.webp"
+      ]
+    },
+    "calendar": {
+      "images": [
+        "https://skydaily.nankki.com/history/media/b4de724bd872559deccce266.webp"
+      ]
+    },
+    "candles": [
+      {
+        "keyword": "大蜡烛",
+        "title": "每日大蜡烛位置",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~"
+          },
+          {
+            "label": "位置分布参考",
+            "text": "大蜡烛堆攻略"
+          },
+          {
+            "label": "小精灵温馨提示",
+            "text": "4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/c37d38160f147e9dc76df94f.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~\n位置分布参考：大蜡烛堆攻略\n小精灵温馨提示：\n4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+      }
+    ],
+    "seasonCandleMap": "禁阁"
+  },
+  "meta": {
+    "fetched_at": "2026-11-28T16:01:37.552Z",
+    "cached": false,
+    "stale": false
+  },
+  "errors": [
+    {
+      "section": "media",
+      "code": "image_unavailable"
+    }
+  ]
+}
