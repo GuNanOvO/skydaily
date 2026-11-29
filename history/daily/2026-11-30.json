@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "data": {
+    "tasks": [
+      {
+        "number": 1,
+        "text": "向一位朋友做个动作",
+        "keyword": null
+      },
+      {
+        "number": 2,
+        "text": "收集30点烛火",
+        "keyword": null
+      },
+      {
+        "number": 3,
+        "text": "和朋友击掌",
+        "keyword": null
+      },
+      {
+        "number": 4,
+        "text": "帮助翻滚捣蛋鬼",
+        "keyword": "翻滚捣蛋鬼任务"
+      }
+    ],
+    "taskDetails": [
+      {
+        "keyword": "翻滚捣蛋鬼任务",
+        "title": "每日任务－帮助翻滚捣蛋鬼",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "请旅人先查看接到的任务名称，然后在下方选择对应指南\n在远古码头找到翻滚捣蛋鬼 ｜ 翻滚捣蛋鬼在幽光山洞需要帮助"
+          },
+          {
+            "label": "小精灵提示",
+            "text": "1、若旅人从未收集过该先祖，任务会显示为：在远古码头找到翻滚捣蛋鬼 ；\n2、若旅人之前已收集过该先祖，任务会显示为：翻滚捣蛋鬼 在幽光山洞需要帮助"
+          }
+        ],
+        "images": [],
+        "videos": [],
+        "links": [],
+        "text": "请旅人先查看接到的任务名称，然后在下方选择对应指南\n在远古码头找到翻滚捣蛋鬼 ｜ 翻滚捣蛋鬼在幽光山洞需要帮助\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在远古码头找到翻滚捣蛋鬼 ；\n2、若旅人之前已收集过该先祖，任务会显示为：翻滚捣蛋鬼 在幽光山洞需要帮助",
+        "variants": [
+          {
+            "label": "在远古码头找到翻滚捣蛋鬼",
+            "title": "在远古码头找到翻滚捣蛋鬼",
+            "sections": [
+              {
+                "label": "先祖位置",
+                "text": "远古码头"
+              },
+              {
+                "label": "任务流程",
+                "text": "1、先前往远古码头找到并收集翻滚捣蛋鬼先祖\n2、按提示在幽光山洞找到先祖\n3、与翻滚捣蛋鬼先祖交互即可完成任务"
+              },
+              {
+                "label": "图片流程",
+                "text": ""
+              },
+              {
+                "label": "视频流程",
+                "text": ""
+              }
+            ],
+            "images": [
+              "https://skydaily.nankki.com/history/media/cb73a2c19a4ce2ef967013ea.webp"
+            ],
+            "videos": [],
+            "links": [],
+            "text": "先祖位置： 远古码头\n任务流程：\n1、先前往远古码头找到并收集翻滚捣蛋鬼先祖\n2、按提示在幽光山洞找到先祖\n3、与翻滚捣蛋鬼先祖交互即可完成任务\n图片流程：\n视频流程："
+          },
+          {
+            "label": "翻滚捣蛋鬼在幽光山洞需要帮助",
+            "title": "翻滚捣蛋鬼在幽光山洞需要帮助",
+            "sections": [
+              {
+                "label": "先祖位置",
+                "text": "幽光山洞"
+              },
+              {
+                "label": "任务流程",
+                "text": "1、先前往幽光山洞\n2、在幽光山洞找到先祖\n3、与翻滚捣蛋鬼先祖交互即可完成任务"
+              },
+              {
+                "label": "图片流程",
+                "text": ""
+              },
+              {
+                "label": "视频流程",
+                "text": ""
+              }
+            ],
+            "images": [
+              "https://skydaily.nankki.com/history/media/523e36611a6cf3b066550d59.webp"
+            ],
+            "videos": [],
+            "links": [],
+            "text": "先祖位置： 幽光山洞\n任务流程：\n1、先前往幽光山洞\n2、在幽光山洞找到先祖\n3、与翻滚捣蛋鬼先祖交互即可完成任务\n图片流程：\n视频流程："
+          }
+        ]
+      },
+      {
+        "keyword": "季节蜡烛探索指南",
+        "title": "季节蜡烛探索指南",
+        "sections": [],
+        "images": [],
+        "videos": [],
+        "links": [
+          "https://h5.ds.163.com/v1/6ad585a083a764003172a423/"
+        ],
+        "text": ""
+      },
+      {
+        "keyword": "小精灵的旅行",
+        "title": "下一站？小精灵也不知道！",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "“小精灵的旅行团，现在出发！”\n“等等，目的地还没定呢！”\n“不如就用抽签来决定吧~”\n在下方用手机截图 动图，即可获取与小精灵的旅行关键词～"
+          }
+        ],
+        "images": [],
+        "videos": [],
+        "links": [],
+        "text": "“小精灵的旅行团，现在出发！”\n“等等，目的地还没定呢！”\n“不如就用抽签来决定吧~”\n在下方用手机截图 动图，即可获取与小精灵的旅行关键词～"
+      }
+    ],
+    "weather": {
+      "text": "今日无碎片降落",
+      "images": [
+        "https://skydaily.nankki.com/history/media/36e438b8ab2bffcf5297649a.webp"
+      ]
+    },
+    "calendar": {
+      "images": [
+        "https://skydaily.nankki.com/history/media/b4de724bd872559deccce266.webp"
+      ]
+    },
+    "candles": [
+      {
+        "keyword": "大蜡烛",
+        "title": "每日大蜡烛位置",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~"
+          },
+          {
+            "label": "位置分布参考",
+            "text": "大蜡烛堆攻略"
+          },
+          {
+            "label": "小精灵温馨提示",
+            "text": "4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/c37d38160f147e9dc76df94f.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~\n位置分布参考：大蜡烛堆攻略\n小精灵温馨提示：\n4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+      }
+    ],
+    "seasonCandleMap": "云野"
+  },
+  "meta": {
+    "fetched_at": "2026-11-29T16:07:33.398Z",
+    "cached": false,
+    "stale": false
+  },
+  "errors": [
+    {
+      "section": "media",
+      "code": "image_unavailable"
+    }
+  ]
+}
