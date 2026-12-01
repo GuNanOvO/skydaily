@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "data": {
+    "tasks": [
+      {
+        "number": 1,
+        "text": "在荧光森林捕捉浮动的光点",
+        "keyword": "荧光森林捕捉光点"
+      },
+      {
+        "number": 2,
+        "text": "拯救一只被黑暗藤蔓困住的遥鲲",
+        "keyword": "拯救遥鲲"
+      },
+      {
+        "number": 3,
+        "text": "和陌生人一起坐在长凳上",
+        "keyword": null
+      },
+      {
+        "number": 4,
+        "text": "帮助躲猫猫拓荒者",
+        "keyword": "躲猫猫拓荒者任务"
+      }
+    ],
+    "taskDetails": [
+      {
+        "keyword": "荧光森林捕捉光点",
+        "title": "在荧光森林捕捉浮动的光点",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "1.进入雨林后，一路往前，前往静谧庭院\n2.直走穿过静谧庭院，即可到达荧光森林\n3.到达荧光森林，能看到天空上浮动的光点，触碰后可捕捉光点"
+          },
+          {
+            "label": "小精灵提醒您",
+            "text": "1、旅人们收集时请万分小心，护佑心火\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图"
+          },
+          {
+            "label": "图片指引",
+            "text": ""
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/b487f910a0d17d524e2d3e99.webp",
+          "https://skydaily.nankki.com/history/media/cd2dd76b6ded4b61094bc61e.webp",
+          "https://skydaily.nankki.com/history/media/8e48eadbeb19cbed66d5d3f8.webp",
+          "https://skydaily.nankki.com/history/media/3a22f035aba8031d801bd704.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "1.进入雨林后，一路往前，前往静谧庭院\n2.直走穿过静谧庭院，即可到达荧光森林\n3.到达荧光森林，能看到天空上浮动的光点，触碰后可捕捉光点\n小精灵提醒您：\n1、旅人们收集时请万分小心，护佑心火\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图\n图片指引："
+      },
+      {
+        "keyword": "拯救遥鲲",
+        "title": "每日任务－拯救遥鲲",
+        "sections": [
+          {
+            "label": "任务",
+            "text": "拯救一只被黑暗藤蔓困住的遥鲲"
+          },
+          {
+            "label": "位置",
+            "text": "密林遗迹(水母图)"
+          },
+          {
+            "label": "步骤",
+            "text": "密林遗迹后往前飞，一共有两处地点"
+          },
+          {
+            "label": "温馨提示",
+            "text": "如果旅人们来到时遥鲲已被救走，可回到遇境/云巢等候几分钟再回来"
+          },
+          {
+            "label": "视频指南",
+            "text": ""
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/b487f910a0d17d524e2d3e99.webp",
+          "https://skydaily.nankki.com/history/media/cd2dd76b6ded4b61094bc61e.webp",
+          "https://skydaily.nankki.com/history/media/3ca3e241224ea2a4b784aaab.webp",
+          "https://skydaily.nankki.com/history/media/87b73323b4a509ca5ab3ef20.webp",
+          "https://skydaily.nankki.com/history/media/5e5b2833d346963d953fb07a.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "任务： 拯救一只被黑暗藤蔓困住的遥鲲\n位置： 密林遗迹(水母图)\n步骤： 密林遗迹后往前飞，一共有两处地点\n温馨提示： 如果旅人们来到时遥鲲已被救走，可回到遇境/云巢等候几分钟再回来\n视频指南："
+      },
+      {
+        "keyword": "躲猫猫拓荒者任务",
+        "title": "每日任务－帮助躲猫猫拓荒者",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "请旅人先查看接到的任务名称，然后在下方选择对应指南\n在荧光森林找到躲猫猫拓荒者 ｜ 躲猫猫拓荒者在密林遗迹需要帮助"
+          },
+          {
+            "label": "小精灵提示",
+            "text": "1、若旅人从未收集过该先祖，任务会显示为：在荧光森林找到躲猫猫拓荒者；\n2、若旅人之前已收集过该先祖，任务会显示为：躲猫猫拓荒者在密林遗迹需要帮助"
+          }
+        ],
+        "images": [],
+        "videos": [],
+        "links": [],
+        "text": "请旅人先查看接到的任务名称，然后在下方选择对应指南\n在荧光森林找到躲猫猫拓荒者 ｜ 躲猫猫拓荒者在密林遗迹需要帮助\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在荧光森林找到躲猫猫拓荒者；\n2、若旅人之前已收集过该先祖，任务会显示为：躲猫猫拓荒者在密林遗迹需要帮助",
+        "variants": [
+          {
+            "label": "在荧光森林找到躲猫猫拓荒者",
+            "title": "在荧光森林找到躲猫猫拓荒者",
+            "sections": [
+              {
+                "label": "任务流程",
+                "text": "1、在荧光森林找到并收集先祖\n2、接着前往密林遗迹\n3、在密林遗迹按提示找到先祖\n4、与其互动，开始躲猫猫游戏\n5、在密林遗迹找到歉意伐木工先祖即可完成任务"
+              },
+              {
+                "label": "图片指引",
+                "text": ""
+              },
+              {
+                "label": "视频指引",
+                "text": ""
+              }
+            ],
+            "images": [
+              "https://skydaily.nankki.com/history/media/a64e4736e7c5f2958be83596.webp"
+            ],
+            "videos": [],
+            "links": [],
+            "text": "任务流程：\n1、在荧光森林找到并收集先祖\n2、接着前往密林遗迹\n3、在密林遗迹按提示找到先祖\n4、与其互动，开始躲猫猫游戏\n5、在密林遗迹找到歉意伐木工先祖即可完成任务\n图片指引：\n视频指引："
+          },
+          {
+            "label": "躲猫猫拓荒者在密林遗迹需要帮助",
+            "title": "躲猫猫拓荒者在密林遗迹需要帮助",
+            "sections": [
+              {
+                "label": "任务流程",
+                "text": "1、在荧光森林找到并收集先祖\n2、接着前往密林遗迹\n3、在密林遗迹找到躲猫猫拓荒者\n4、与其互动，开始躲猫猫游戏\n5、找到歉意伐木工先祖即可完成任务"
+              },
+              {
+                "label": "图片指引",
+                "text": ""
+              },
+              {
+                "label": "视频指引",
+                "text": ""
+              }
+            ],
+            "images": [
+              "https://skydaily.nankki.com/history/media/b487f910a0d17d524e2d3e99.webp",
+              "https://skydaily.nankki.com/history/media/cd2dd76b6ded4b61094bc61e.webp",
+              "https://skydaily.nankki.com/history/media/3ca3e241224ea2a4b784aaab.webp",
+              "https://skydaily.nankki.com/history/media/af3be3bedbf77992a4b950a1.webp"
+            ],
+            "videos": [],
+            "links": [],
+            "text": "任务流程：\n1、在荧光森林找到并收集先祖\n2、接着前往密林遗迹\n3、在密林遗迹找到躲猫猫拓荒者\n4、与其互动，开始躲猫猫游戏\n5、找到歉意伐木工先祖即可完成任务\n图片指引：\n视频指引："
+          }
+        ]
+      },
+      {
+        "keyword": "季节蜡烛探索指南",
+        "title": "季节蜡烛探索指南",
+        "sections": [],
+        "images": [],
+        "videos": [],
+        "links": [
+          "https://h5.ds.163.com/v1/6ad585a083a764003172a423/"
+        ],
+        "text": ""
+      },
+      {
+        "keyword": "小精灵的旅行",
+        "title": "下一站？小精灵也不知道！",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "“小精灵的旅行团，现在出发！”\n“等等，目的地还没定呢！”\n“不如就用抽签来决定吧~”\n在下方用手机截图 动图，即可获取与小精灵的旅行关键词～"
+          }
+        ],
+        "images": [],
+        "videos": [],
+        "links": [],
+        "text": "“小精灵的旅行团，现在出发！”\n“等等，目的地还没定呢！”\n“不如就用抽签来决定吧~”\n在下方用手机截图 动图，即可获取与小精灵的旅行关键词～"
+      }
+    ],
+    "weather": {
+      "text": "今日无碎片降落",
+      "images": [
+        "https://skydaily.nankki.com/history/media/786738d123af1a8767665d93.webp"
+      ]
+    },
+    "calendar": {
+      "images": [
+        "https://skydaily.nankki.com/history/media/b4de724bd872559deccce266.webp"
+      ]
+    },
+    "candles": [
+      {
+        "keyword": "大蜡烛",
+        "title": "每日大蜡烛位置",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~"
+          },
+          {
+            "label": "位置分布参考",
+            "text": "大蜡烛堆攻略"
+          },
+          {
+            "label": "小精灵温馨提示",
+            "text": "4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/c37d38160f147e9dc76df94f.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~\n位置分布参考：大蜡烛堆攻略\n小精灵温馨提示：\n4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+      }
+    ],
+    "seasonCandleMap": "雨林"
+  },
+  "meta": {
+    "fetched_at": "2026-12-01T16:01:15.343Z",
+    "cached": false,
+    "stale": false
+  },
+  "errors": [
+    {
+      "section": "media",
+      "code": "image_unavailable"
+    }
+  ]
+}
