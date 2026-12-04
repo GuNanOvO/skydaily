@@ -1,61 +1,73 @@
 {
   "schema_version": 1,
-  "date": "2026-11-05",
+  "date": "2026-12-05",
   "timezone": "Asia/Shanghai",
   "data": {
     "tasks": [
       {
         "number": 1,
-        "text": "向一位玩家鞠躬",
-        "keyword": null
+        "text": "在云顶浮石上冥想",
+        "keyword": "云顶浮石冥想"
       },
       {
         "number": 2,
-        "text": "向一位玩家招手",
-        "keyword": null
+        "text": "掀翻5只螃蟹",
+        "keyword": "掀螃蟹攻略"
       },
       {
         "number": 3,
-        "text": "接受一位朋友的礼物",
+        "text": "向一位朋友招手",
         "keyword": null
       },
       {
         "number": 4,
-        "text": "前往云野重温鼓掌钟匠的回忆",
-        "keyword": "鼓掌钟匠路线"
+        "text": "和陌生人一起坐在长凳上",
+        "keyword": null
       }
     ],
     "taskDetails": [
       {
-        "keyword": "鼓掌钟匠路线",
-        "title": "云野·鼓掌钟匠",
+        "keyword": "云顶浮石冥想",
+        "title": "每日任务－在云顶浮石上冥想",
         "sections": [
           {
-            "label": "先祖位置",
-            "text": "进入云野仙乡，飞向左边的小岛，在小岛前方的洞口和小伙伴一起合力开门，先祖就在里面等候~"
+            "label": "位置",
+            "text": "云野右侧隐藏地图"
+          },
+          {
+            "label": "路线",
+            "text": "进入云野后，往右进入隐藏图，前往第二个浮岛"
+          },
+          {
+            "label": "图文指引",
+            "text": ""
           },
           {
             "label": "视频指引",
             "text": ""
-          },
-          {
-            "label": "温馨提示",
-            "text": "2、若在图示位置找不到先祖，有可能是因为其他旅人正在收集，可重新进入地图再试试看～"
-          },
-          {
-            "label": "兑换图鉴",
-            "text": ""
           }
         ],
         "images": [
-          "https://skydaily.nankki.com/history/media/8a4703203d434cf8410b4bb2.webp",
-          "https://skydaily.nankki.com/history/media/65c4c598e466c42617f97612.webp",
-          "https://skydaily.nankki.com/history/media/55ecd9b341854ddf023f145b.webp",
-          "https://skydaily.nankki.com/history/media/848e214c5928a9029b918683.webp"
+          "https://skydaily.nankki.com/history/media/4cca4e1fb542b4b31800dd79.webp",
+          "https://skydaily.nankki.com/history/media/4743e978cefd3e727f859408.webp"
         ],
         "videos": [],
         "links": [],
-        "text": "先祖位置： 进入云野仙乡，飞向左边的小岛，在小岛前方的洞口和小伙伴一起合力开门，先祖就在里面等候~\n视频指引：\n温馨提示：\n2、若在图示位置找不到先祖，有可能是因为其他旅人正在收集，可重新进入地图再试试看～\n兑换图鉴："
+        "text": "位置： 云野右侧隐藏地图\n路线： 进入云野后，往右进入隐藏图，前往第二个浮岛\n图文指引：\n视频指引："
+      },
+      {
+        "keyword": "掀螃蟹攻略",
+        "title": "掀螃蟹",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "在螃蟹周围长按角色，发出呐喊 ，即可掀翻周围的螃蟹哦。\n走近被掀翻 的螃蟹，会出现小图标 ，点击就可以抓起螃蟹啦~"
+          }
+        ],
+        "images": [],
+        "videos": [],
+        "links": [],
+        "text": "在螃蟹周围长按角色，发出呐喊 ，即可掀翻周围的螃蟹哦。\n走近被掀翻 的螃蟹，会出现小图标 ，点击就可以抓起螃蟹啦~"
       },
       {
         "keyword": "季节蜡烛探索指南",
@@ -84,14 +96,16 @@
       }
     ],
     "weather": {
-      "text": "今日无碎片降落",
+      "text": "大部分地区地区夜间晴朗，圆梦村将会有灼热碎片降落",
       "images": [
-        "https://skydaily.nankki.com/history/media/36e438b8ab2bffcf5297649a.webp"
+        "https://skydaily.nankki.com/history/media/5b0daa6002e23e6c36872de7.webp",
+        "https://skydaily.nankki.com/history/media/ab76bc316b3edc272ea21c36.webp",
+        "https://skydaily.nankki.com/history/media/7e7d5e36da8601dba620a7e6.webp"
       ]
     },
     "calendar": {
       "images": [
-        "https://skydaily.nankki.com/history/media/5a7afa8abe7bf94d4688c40d.webp"
+        "https://skydaily.nankki.com/history/media/6e49635c5544a3da03d3e407.webp"
       ]
     },
     "candles": [
@@ -123,7 +137,7 @@
     "seasonCandleMap": "云野"
   },
   "meta": {
-    "fetched_at": "2026-11-05T05:31:09.005Z",
+    "fetched_at": "2026-12-04T16:02:28.907Z",
     "cached": false,
     "stale": false
   },
