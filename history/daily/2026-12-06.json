@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "data": {
+    "tasks": [
+      {
+        "number": 1,
+        "text": "在雨林的大树屋捕捉3个光点",
+        "keyword": "大树屋捕捉光点"
+      },
+      {
+        "number": 2,
+        "text": "点燃20根蜡烛",
+        "keyword": null
+      },
+      {
+        "number": 3,
+        "text": "和朋友击掌",
+        "keyword": null
+      },
+      {
+        "number": 4,
+        "text": "收集橙色光芒",
+        "keyword": "橙色光芒"
+      }
+    ],
+    "taskDetails": [
+      {
+        "keyword": "大树屋捕捉光点",
+        "title": "在雨林的大树屋捕捉浮动的光点",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "1.先前往雨林大厅\n2.往右前飞，即可找到大树屋入口\n3.到达大树屋前，能看到天空上浮动的光点，触碰后可捕捉光点"
+          },
+          {
+            "label": "小精灵提醒您",
+            "text": "1、未完成集结季季节任务的旅人们收集时请万分小心，护佑心火\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图"
+          },
+          {
+            "label": "图片指引",
+            "text": ""
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/ca59149234f82f86c2207c58.webp",
+          "https://skydaily.nankki.com/history/media/7125babcc7b55014494dc11c.webp",
+          "https://skydaily.nankki.com/history/media/54f693f6615ef8279ac9e6fb.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "1.先前往雨林大厅\n2.往右前飞，即可找到大树屋入口\n3.到达大树屋前，能看到天空上浮动的光点，触碰后可捕捉光点\n小精灵提醒您：\n1、未完成集结季季节任务的旅人们收集时请万分小心，护佑心火\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图\n图片指引："
+      },
+      {
+        "keyword": "橙色光芒",
+        "title": "每日任务－橙色光芒",
+        "sections": [
+          {
+            "label": "位置",
+            "text": "雨林三图"
+          },
+          {
+            "label": "指引",
+            "text": "进入雨林三图后往左飞，找到合适的点位等待即可"
+          },
+          {
+            "label": "视频指引",
+            "text": ""
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/b487f910a0d17d524e2d3e99.webp",
+          "https://skydaily.nankki.com/history/media/cd2dd76b6ded4b61094bc61e.webp",
+          "https://skydaily.nankki.com/history/media/3ca3e241224ea2a4b784aaab.webp",
+          "https://skydaily.nankki.com/history/media/aaab6d5a2f58e8e30838b31e.webp",
+          "https://skydaily.nankki.com/history/media/4a7980ce7a3439f0c59a2211.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "位置： 雨林三图\n指引： 进入雨林三图后往左飞，找到合适的点位等待即可\n视频指引："
+      },
+      {
+        "keyword": "季节蜡烛探索指南",
+        "title": "季节蜡烛探索指南",
+        "sections": [],
+        "images": [],
+        "videos": [],
+        "links": [
+          "https://h5.ds.163.com/v1/6ad585a083a764003172a423/"
+        ],
+        "text": ""
+      },
+      {
+        "keyword": "小精灵的旅行",
+        "title": "下一站？小精灵也不知道！",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "“小精灵的旅行团，现在出发！”\n“等等，目的地还没定呢！”\n“不如就用抽签来决定吧~”\n在下方用手机截图 动图，即可获取与小精灵的旅行关键词～"
+          }
+        ],
+        "images": [],
+        "videos": [],
+        "links": [],
+        "text": "“小精灵的旅行团，现在出发！”\n“等等，目的地还没定呢！”\n“不如就用抽签来决定吧~”\n在下方用手机截图 动图，即可获取与小精灵的旅行关键词～"
+      }
+    ],
+    "weather": {
+      "text": "大部分地区地区阴天多云，失落方舟将会有灼热碎片降落",
+      "images": [
+        "https://skydaily.nankki.com/history/media/0445c8e3f6bdb3319620a5f6.webp",
+        "https://skydaily.nankki.com/history/media/696bcd88614597ab8fef68ab.webp",
+        "https://skydaily.nankki.com/history/media/99b7cd35ea97bbbeda12070a.webp"
+      ]
+    },
+    "calendar": {
+      "images": [
+        "https://skydaily.nankki.com/history/media/6e49635c5544a3da03d3e407.webp"
+      ]
+    },
+    "candles": [
+      {
+        "keyword": "大蜡烛",
+        "title": "每日大蜡烛位置",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~"
+          },
+          {
+            "label": "位置分布参考",
+            "text": "大蜡烛堆攻略"
+          },
+          {
+            "label": "小精灵温馨提示",
+            "text": "4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/c37d38160f147e9dc76df94f.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~\n位置分布参考：大蜡烛堆攻略\n小精灵温馨提示：\n4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+      }
+    ],
+    "seasonCandleMap": "雨林"
+  },
+  "meta": {
+    "fetched_at": "2026-12-05T16:13:47.643Z",
+    "cached": false,
+    "stale": false
+  },
+  "errors": [
+    {
+      "section": "media",
+      "code": "image_unavailable"
+    }
+  ]
+}
