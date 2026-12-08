@@ -1,31 +1,75 @@
 {
   "schema_version": 1,
-  "date": "2026-11-09",
+  "date": "2026-12-09",
   "timezone": "Asia/Shanghai",
   "data": {
     "tasks": [
       {
         "number": 1,
         "text": "净化10株黑暗植物",
-        "keyword": null
+        "keyword": "净化黑暗植物"
       },
       {
         "number": 2,
-        "text": "向一位朋友做个动作",
-        "keyword": null
+        "text": "在荧光小菇旁回复能量",
+        "keyword": "荧光小菇"
       },
       {
         "number": 3,
-        "text": "拾起一只螃蟹",
+        "text": "掀翻5只螃蟹",
         "keyword": "掀螃蟹攻略"
       },
       {
         "number": 4,
-        "text": "在禁阁神殿冥想",
-        "keyword": "禁阁顶层冥想"
+        "text": "在禁阁的庇护所中捕捉3个光点",
+        "keyword": "庇护所捕捉光点"
       }
     ],
     "taskDetails": [
+      {
+        "keyword": "净化黑暗植物",
+        "title": "每日任务－净化10株黑暗植物",
+        "sections": [
+          {
+            "label": "1.地点",
+            "text": "在雨林与暮土 比较容易找到"
+          },
+          {
+            "label": "2.净化",
+            "text": "黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/a1d2eeb42dac5e4e5b9257e9.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "1.地点： 在雨林与暮土 比较容易找到\n2.净化： 黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。"
+      },
+      {
+        "keyword": "荧光小菇",
+        "title": "荧光小菇",
+        "sections": [
+          {
+            "label": "小贴士",
+            "text": "旅人们跳到荧光小菇上可补充能量\n(能量几乎消耗完时再跳上去会更容易完成每日任务 哦)"
+          },
+          {
+            "label": "地点",
+            "text": "荧光小菇 是生长在雨林的植物。"
+          },
+          {
+            "label": "特性",
+            "text": "荧光小菇 呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/147bcbe5c9be71e5ae7b40c8.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "小贴士： 旅人们跳到荧光小菇上可补充能量\n(能量几乎消耗完时再跳上去会更容易完成每日任务 哦)\n地点： 荧光小菇 是生长在雨林的植物。\n特性： 荧光小菇 呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。"
+      },
       {
         "keyword": "掀螃蟹攻略",
         "title": "掀螃蟹",
@@ -41,35 +85,32 @@
         "text": "在螃蟹周围长按角色，发出呐喊 ，即可掀翻周围的螃蟹哦。\n走近被掀翻 的螃蟹，会出现小图标 ，点击就可以抓起螃蟹啦~"
       },
       {
-        "keyword": "禁阁顶层冥想",
-        "title": "每日任务－在禁阁神殿冥想",
+        "keyword": "庇护所捕捉光点",
+        "title": "在禁阁的庇护所中捕捉浮动的光点",
         "sections": [
           {
-            "label": "任务",
-            "text": "在禁阁的神坛旁冥想"
+            "label": "简介",
+            "text": "1、前往禁阁大厅，进入庇护所\n2、进入庇护所后往前走，浮动的光点就在前方飞\n3、触碰后可捕捉光点"
           },
           {
-            "label": "位置",
-            "text": "禁阁终点旁"
+            "label": "小精灵提醒您",
+            "text": "1、进入庇护前所需要收集一位禁阁常驻先祖\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图"
           },
           {
-            "label": "步骤",
-            "text": "进入禁阁后一直上到第六层(最高层)，往左前方走就看到啦"
+            "label": "图片指引",
+            "text": ""
+          },
+          {
+            "label": "视频攻略",
+            "text": ""
           }
         ],
         "images": [
-          "https://skydaily.nankki.com/history/media/a7be00338373f6ee951f5ffb.webp",
-          "https://skydaily.nankki.com/history/media/fc0612a709d4d337b69b8267.webp",
-          "https://skydaily.nankki.com/history/media/862d80594f52c1fc60e4385a.webp",
-          "https://skydaily.nankki.com/history/media/1554775aa55c466fd520f48a.webp",
-          "https://skydaily.nankki.com/history/media/5e4b2936df0766eb2241f06a.webp",
-          "https://skydaily.nankki.com/history/media/b662cf3479fe7c7b689994be.webp",
-          "https://skydaily.nankki.com/history/media/0e049ea6d785145a3bc7d201.webp",
-          "https://skydaily.nankki.com/history/media/f0bd5b57ab1eb7167e96e279.webp"
+          "https://skydaily.nankki.com/history/media/a85f2cb45157be8b9712aa7e.webp"
         ],
         "videos": [],
         "links": [],
-        "text": "任务： 在禁阁的神坛旁冥想\n位置： 禁阁终点旁\n步骤： 进入禁阁后一直上到第六层(最高层)，往左前方走就看到啦"
+        "text": "1、前往禁阁大厅，进入庇护所\n2、进入庇护所后往前走，浮动的光点就在前方飞\n3、触碰后可捕捉光点\n小精灵提醒您：\n1、进入庇护前所需要收集一位禁阁常驻先祖\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图\n图片指引：\n视频攻略："
       },
       {
         "keyword": "季节蜡烛探索指南",
@@ -105,7 +146,7 @@
     },
     "calendar": {
       "images": [
-        "https://skydaily.nankki.com/history/media/6a7a7fedc5109d855550d059.webp"
+        "https://skydaily.nankki.com/history/media/6e49635c5544a3da03d3e407.webp"
       ]
     },
     "candles": [
@@ -137,7 +178,7 @@
     "seasonCandleMap": "禁阁"
   },
   "meta": {
-    "fetched_at": "2026-11-09T12:21:13.392Z",
+    "fetched_at": "2026-12-08T16:04:05.857Z",
     "cached": false,
     "stale": false
   },
