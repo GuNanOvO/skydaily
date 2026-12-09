@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "data": {
+    "tasks": [
+      {
+        "number": 1,
+        "text": "点亮一位玩家",
+        "keyword": null
+      },
+      {
+        "number": 2,
+        "text": "点燃20根蜡烛",
+        "keyword": null
+      },
+      {
+        "number": 3,
+        "text": "收集30点烛火",
+        "keyword": null
+      },
+      {
+        "number": 4,
+        "text": "前往云野重温辛劳码头工的回忆",
+        "keyword": "辛劳码头工路线"
+      }
+    ],
+    "taskDetails": [
+      {
+        "keyword": "辛劳码头工路线",
+        "title": "云野·辛劳码头工",
+        "sections": [
+          {
+            "label": "先祖位置",
+            "text": "1、穿过云野大厅，飞过风洞\n2、站在蝴蝶平原上，左边的大山之间有一个入口\n3、从入口进入幽光山洞，进入幽光山洞后找到隐藏入口\n4、先祖就在隐藏入口里面。"
+          },
+          {
+            "label": "温馨提示",
+            "text": "幽光山洞需要先解锁 2个晨岛先祖 和 3个云野先祖 才能进入\n>>>晨岛常驻先祖\n>>>云野常驻先祖\n进入幽光山洞中的隐藏门需要先收集1位雨林先祖 才能进入\n>>>雨林常驻先祖"
+          },
+          {
+            "label": "视频指引",
+            "text": ""
+          },
+          {
+            "label": "兑换图鉴",
+            "text": ""
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/37b93ed61c3e4bf0eddaf041.webp",
+          "https://skydaily.nankki.com/history/media/190ebaab0f72a1b0a4e3e9b2.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "先祖位置：\n1、穿过云野大厅，飞过风洞\n2、站在蝴蝶平原上，左边的大山之间有一个入口\n3、从入口进入幽光山洞，进入幽光山洞后找到隐藏入口\n4、先祖就在隐藏入口里面。\n温馨提示：\n幽光山洞需要先解锁 2个晨岛先祖 和 3个云野先祖 才能进入\n>>>晨岛常驻先祖\n>>>云野常驻先祖\n进入幽光山洞中的隐藏门需要先收集1位雨林先祖 才能进入\n>>>雨林常驻先祖\n视频指引：\n兑换图鉴：",
+        "variants": [
+          {
+            "label": "晨岛常驻先祖",
+            "title": "晨岛常驻先祖",
+            "sections": [
+              {
+                "label": "简介",
+                "text": "点击上面的先祖即可查看对应先祖位置哦 (•̀ᴗ-)✧"
+              }
+            ],
+            "images": [
+              "https://skydaily.nankki.com/history/media/7ae74e121cc89ab992cebbed.webp"
+            ],
+            "videos": [],
+            "links": [],
+            "text": "点击上面的先祖即可查看对应先祖位置哦 (•̀ᴗ-)✧"
+          },
+          {
+            "label": "云野常驻先祖",
+            "title": "云野常驻先祖",
+            "sections": [
+              {
+                "label": "简介",
+                "text": "点击上面的先祖即可查看对应先祖位置哦 (•̀ᴗ-)✧"
+              }
+            ],
+            "images": [
+              "https://skydaily.nankki.com/history/media/83b8b366b0a58cee7e275f76.webp"
+            ],
+            "videos": [],
+            "links": [],
+            "text": "点击上面的先祖即可查看对应先祖位置哦 (•̀ᴗ-)✧"
+          },
+          {
+            "label": "雨林常驻先祖",
+            "title": "雨林常驻先祖",
+            "sections": [
+              {
+                "label": "简介",
+                "text": "点击上面的先祖即可查看对应先祖位置哦 (•̀ᴗ-)✧"
+              }
+            ],
+            "images": [
+              "https://skydaily.nankki.com/history/media/df72cfc171665696628b8c7d.webp"
+            ],
+            "videos": [],
+            "links": [],
+            "text": "点击上面的先祖即可查看对应先祖位置哦 (•̀ᴗ-)✧"
+          }
+        ]
+      },
+      {
+        "keyword": "季节蜡烛探索指南",
+        "title": "季节蜡烛探索指南",
+        "sections": [],
+        "images": [],
+        "videos": [],
+        "links": [
+          "https://h5.ds.163.com/v1/6ad585a083a764003172a423/"
+        ],
+        "text": ""
+      },
+      {
+        "keyword": "小精灵的旅行",
+        "title": "下一站？小精灵也不知道！",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "“小精灵的旅行团，现在出发！”\n“等等，目的地还没定呢！”\n“不如就用抽签来决定吧~”\n在下方用手机截图 动图，即可获取与小精灵的旅行关键词～"
+          }
+        ],
+        "images": [],
+        "videos": [],
+        "links": [],
+        "text": "“小精灵的旅行团，现在出发！”\n“等等，目的地还没定呢！”\n“不如就用抽签来决定吧~”\n在下方用手机截图 动图，即可获取与小精灵的旅行关键词～"
+      }
+    ],
+    "weather": {
+      "text": "今日无碎片降落",
+      "images": [
+        "https://skydaily.nankki.com/history/media/36e438b8ab2bffcf5297649a.webp"
+      ]
+    },
+    "calendar": {
+      "images": [
+        "https://skydaily.nankki.com/history/media/6e49635c5544a3da03d3e407.webp"
+      ]
+    },
+    "candles": [
+      {
+        "keyword": "大蜡烛",
+        "title": "每日大蜡烛位置",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~"
+          },
+          {
+            "label": "位置分布参考",
+            "text": "大蜡烛堆攻略"
+          },
+          {
+            "label": "小精灵温馨提示",
+            "text": "4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/c37d38160f147e9dc76df94f.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~\n位置分布参考：大蜡烛堆攻略\n小精灵温馨提示：\n4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+      }
+    ],
+    "seasonCandleMap": "云野"
+  },
+  "meta": {
+    "fetched_at": "2026-12-09T16:01:00.572Z",
+    "cached": false,
+    "stale": false
+  },
+  "errors": [
+    {
+      "section": "media",
+      "code": "image_unavailable"
+    }
+  ]
+}
