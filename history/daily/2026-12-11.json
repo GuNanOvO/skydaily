@@ -1,31 +1,56 @@
 {
   "schema_version": 1,
-  "date": "2026-11-11",
+  "date": "2026-12-11",
   "timezone": "Asia/Shanghai",
   "data": {
     "tasks": [
       {
         "number": 1,
-        "text": "和朋友击掌",
-        "keyword": null
+        "text": "在水母上回复能量",
+        "keyword": "水母位置"
       },
       {
         "number": 2,
-        "text": "点燃20根蜡烛",
-        "keyword": null
-      },
-      {
-        "number": 3,
         "text": "掀翻5只螃蟹",
         "keyword": "掀螃蟹攻略"
       },
       {
+        "number": 3,
+        "text": "接受一位朋友的礼物",
+        "keyword": null
+      },
+      {
         "number": 4,
-        "text": "在荧光森林捕捉浮动的光点",
-        "keyword": "荧光森林捕捉光点"
+        "text": "在风行网道捕捉三个光之碎片",
+        "keyword": "风行网道捕捉光点"
       }
     ],
     "taskDetails": [
+      {
+        "keyword": "水母位置",
+        "title": "每日任务－在水母上恢复能量",
+        "sections": [
+          {
+            "label": "位置",
+            "text": "密林遗迹(水母图)"
+          },
+          {
+            "label": "步骤",
+            "text": "密林遗迹后往前飞，来到终点图前的雨亭，点亮蜡烛即可召唤出一排水母"
+          },
+          {
+            "label": "注意",
+            "text": "几乎消耗完能量后再跳上水母会更容易完成任务哦"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/20ab602b08dc7bbc7543ab97.webp",
+          "https://skydaily.nankki.com/history/media/4c6c0134eed11351ab03141b.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "位置：密林遗迹(水母图)\n步骤：密林遗迹后往前飞，来到终点图前的雨亭，点亮蜡烛即可召唤出一排水母\n注意：几乎消耗完能量后再跳上水母会更容易完成任务哦"
+      },
       {
         "keyword": "掀螃蟹攻略",
         "title": "掀螃蟹",
@@ -41,16 +66,16 @@
         "text": "在螃蟹周围长按角色，发出呐喊 ，即可掀翻周围的螃蟹哦。\n走近被掀翻 的螃蟹，会出现小图标 ，点击就可以抓起螃蟹啦~"
       },
       {
-        "keyword": "荧光森林捕捉光点",
-        "title": "在荧光森林捕捉浮动的光点",
+        "keyword": "风行网道捕捉光点",
+        "title": "在风行网道捕捉浮动的光点",
         "sections": [
           {
             "label": "简介",
-            "text": "1.进入雨林后，一路往前，前往静谧庭院\n2.直走穿过静谧庭院，即可到达荧光森林\n3.到达荧光森林，能看到天空上浮动的光点，触碰后可捕捉光点"
+            "text": "1、先前往雨林大厅\n2、往右飞，找到风行网道入口\n3、到达风行网道后向前飞，能看到浮动的光点，触碰后可捕捉光点."
           },
           {
             "label": "小精灵提醒您",
-            "text": "1、旅人们收集时请万分小心，护佑心火\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图"
+            "text": "1、进入风行网道先收集一位禁阁常驻先祖哦 >>>点击查看\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图"
           },
           {
             "label": "图片指引",
@@ -58,14 +83,13 @@
           }
         ],
         "images": [
-          "https://skydaily.nankki.com/history/media/b487f910a0d17d524e2d3e99.webp",
-          "https://skydaily.nankki.com/history/media/cd2dd76b6ded4b61094bc61e.webp",
-          "https://skydaily.nankki.com/history/media/8e48eadbeb19cbed66d5d3f8.webp",
-          "https://skydaily.nankki.com/history/media/3a22f035aba8031d801bd704.webp"
+          "https://skydaily.nankki.com/history/media/93f424b04c3ac1c1fdff05f1.webp",
+          "https://skydaily.nankki.com/history/media/ca6c969a157012aefddb116e.webp",
+          "https://skydaily.nankki.com/history/media/6860b5810f16075bc730af40.webp"
         ],
         "videos": [],
         "links": [],
-        "text": "1.进入雨林后，一路往前，前往静谧庭院\n2.直走穿过静谧庭院，即可到达荧光森林\n3.到达荧光森林，能看到天空上浮动的光点，触碰后可捕捉光点\n小精灵提醒您：\n1、旅人们收集时请万分小心，护佑心火\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图\n图片指引："
+        "text": "1、先前往雨林大厅\n2、往右飞，找到风行网道入口\n3、到达风行网道后向前飞，能看到浮动的光点，触碰后可捕捉光点.\n小精灵提醒您：\n1、进入风行网道先收集一位禁阁常驻先祖哦 >>>点击查看\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图\n图片指引："
       },
       {
         "keyword": "季节蜡烛探索指南",
@@ -101,7 +125,7 @@
     },
     "calendar": {
       "images": [
-        "https://skydaily.nankki.com/history/media/6a7a7fedc5109d855550d059.webp"
+        "https://skydaily.nankki.com/history/media/6e49635c5544a3da03d3e407.webp"
       ]
     },
     "candles": [
@@ -133,7 +157,7 @@
     "seasonCandleMap": "雨林"
   },
   "meta": {
-    "fetched_at": "2026-11-11T00:11:09.401Z",
+    "fetched_at": "2026-12-10T16:03:01.605Z",
     "cached": false,
     "stale": false
   },
