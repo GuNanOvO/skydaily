@@ -1,55 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "timezone": "Asia/Shanghai",
   "data": {
     "tasks": [
       {
         "number": 1,
-        "text": "点燃20根蜡烛",
-        "keyword": null
+        "text": "净化10株黑暗植物",
+        "keyword": "净化黑暗植物"
       },
       {
         "number": 2,
-        "text": "向一位朋友招手",
+        "text": "向一位玩家招手",
         "keyword": null
       },
       {
         "number": 3,
-        "text": "净化10株黑暗植物",
-        "keyword": null
+        "text": "在荧光小菇旁回复能量",
+        "keyword": "荧光小菇"
       },
       {
         "number": 4,
-        "text": "在水母上回复能量",
-        "keyword": "水母位置"
+        "text": "点燃20根蜡烛",
+        "keyword": null
       }
     ],
     "taskDetails": [
       {
-        "keyword": "水母位置",
-        "title": "每日任务－在水母上恢复能量",
+        "keyword": "净化黑暗植物",
+        "title": "每日任务－净化10株黑暗植物",
         "sections": [
           {
-            "label": "位置",
-            "text": "密林遗迹(水母图)"
+            "label": "1.地点",
+            "text": "在雨林与暮土 比较容易找到"
           },
           {
-            "label": "步骤",
-            "text": "密林遗迹后往前飞，来到终点图前的雨亭，点亮蜡烛即可召唤出一排水母"
-          },
-          {
-            "label": "注意",
-            "text": "几乎消耗完能量后再跳上水母会更容易完成任务哦"
+            "label": "2.净化",
+            "text": "黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。"
           }
         ],
         "images": [
-          "https://skydaily.nankki.com/history/media/20ab602b08dc7bbc7543ab97.webp",
-          "https://skydaily.nankki.com/history/media/4c6c0134eed11351ab03141b.webp"
+          "https://skydaily.nankki.com/history/media/a1d2eeb42dac5e4e5b9257e9.webp"
         ],
         "videos": [],
         "links": [],
-        "text": "位置：密林遗迹(水母图)\n步骤：密林遗迹后往前飞，来到终点图前的雨亭，点亮蜡烛即可召唤出一排水母\n注意：几乎消耗完能量后再跳上水母会更容易完成任务哦"
+        "text": "1.地点： 在雨林与暮土 比较容易找到\n2.净化： 黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。"
+      },
+      {
+        "keyword": "荧光小菇",
+        "title": "荧光小菇",
+        "sections": [
+          {
+            "label": "小贴士",
+            "text": "旅人们跳到荧光小菇上可补充能量\n(能量几乎消耗完时再跳上去会更容易完成每日任务 哦)"
+          },
+          {
+            "label": "地点",
+            "text": "荧光小菇 是生长在雨林的植物。"
+          },
+          {
+            "label": "特性",
+            "text": "荧光小菇 呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/147bcbe5c9be71e5ae7b40c8.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "小贴士： 旅人们跳到荧光小菇上可补充能量\n(能量几乎消耗完时再跳上去会更容易完成每日任务 哦)\n地点： 荧光小菇 是生长在雨林的植物。\n特性： 荧光小菇 呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。"
       },
       {
         "keyword": "季节蜡烛探索指南",
@@ -78,19 +97,16 @@
       }
     ],
     "weather": {
-      "text": "大部分地区地区阴天多云，雪隐峰将会有灼热碎片降落",
+      "text": "大部分地区地区阴天多云，滑冰场将会有冷却碎片 降落",
       "images": [
-        "https://skydaily.nankki.com/history/media/3f79d6c68d36852f80d2bbed.webp",
-        "https://skydaily.nankki.com/history/media/ab76bc316b3edc272ea21c36.webp",
-        "https://skydaily.nankki.com/history/media/2465048759cf97f69d9ab3f8.webp",
-        "https://skydaily.nankki.com/history/media/3ea875d9832d76815ca9e3bd.webp",
-        "https://skydaily.nankki.com/history/media/400ab1e0ef8bdff590f16d7a.webp",
-        "https://skydaily.nankki.com/history/media/967c499969eb5dba2482c23e.webp"
+        "https://skydaily.nankki.com/history/media/8b4f2f75bcdf92389c4d2a5e.webp",
+        "https://skydaily.nankki.com/history/media/1b83625df624b95d2d2ffbd7.webp",
+        "https://skydaily.nankki.com/history/media/9b07749a8bd739ac1b42c3e9.webp"
       ]
     },
     "calendar": {
       "images": [
-        "https://skydaily.nankki.com/history/media/b4de724bd872559deccce266.webp"
+        "https://skydaily.nankki.com/history/media/cbc457ccd8e6e840c0a61520.webp"
       ]
     },
     "candles": [
@@ -122,7 +138,7 @@
     "seasonCandleMap": "云野"
   },
   "meta": {
-    "fetched_at": "2026-11-14T16:01:04.640Z",
+    "fetched_at": "2026-12-14T16:03:18.795Z",
     "cached": false,
     "stale": false
   },
