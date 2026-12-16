@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "data": {
+    "tasks": [
+      {
+        "number": 1,
+        "text": "在圆梦村的温泉休息一下",
+        "keyword": "圆梦村温泉休息"
+      },
+      {
+        "number": 2,
+        "text": "净化10株黑暗植物",
+        "keyword": "净化黑暗植物"
+      },
+      {
+        "number": 3,
+        "text": "和朋友击掌",
+        "keyword": null
+      },
+      {
+        "number": 4,
+        "text": "收集30点烛火",
+        "keyword": null
+      }
+    ],
+    "taskDetails": [
+      {
+        "keyword": "圆梦村温泉休息",
+        "title": "每日任务-在圆梦村的温泉休息一下",
+        "sections": [
+          {
+            "label": "位置",
+            "text": "霞谷-圆梦村"
+          },
+          {
+            "label": "指引",
+            "text": "1.先前往霞谷大厅\n2.往右飞，找到圆梦村入口\n3.进入圆梦村后，前往右上方的山峰，温泉就在此处\n4.在温泉处稍作休息，待任务进度条满即可"
+          },
+          {
+            "label": "视频指引",
+            "text": ""
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/ab76bc316b3edc272ea21c36.webp",
+          "https://skydaily.nankki.com/history/media/3dadeeb1a52382355a22d0be.webp",
+          "https://skydaily.nankki.com/history/media/e62ac35aceb691fc5c6fcfb9.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "位置： 霞谷-圆梦村\n指引：\n1.先前往霞谷大厅\n2.往右飞，找到圆梦村入口\n3.进入圆梦村后，前往右上方的山峰，温泉就在此处\n4.在温泉处稍作休息，待任务进度条满即可\n视频指引："
+      },
+      {
+        "keyword": "净化黑暗植物",
+        "title": "每日任务－净化10株黑暗植物",
+        "sections": [
+          {
+            "label": "1.地点",
+            "text": "在雨林与暮土 比较容易找到"
+          },
+          {
+            "label": "2.净化",
+            "text": "黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/a1d2eeb42dac5e4e5b9257e9.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "1.地点： 在雨林与暮土 比较容易找到\n2.净化： 黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。"
+      },
+      {
+        "keyword": "季节蜡烛探索指南",
+        "title": "季节蜡烛探索指南",
+        "sections": [],
+        "images": [],
+        "videos": [],
+        "links": [
+          "https://h5.ds.163.com/v1/6ad585a083a764003172a423/"
+        ],
+        "text": ""
+      },
+      {
+        "keyword": "小精灵的旅行",
+        "title": "下一站？小精灵也不知道！",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "“小精灵的旅行团，现在出发！”\n“等等，目的地还没定呢！”\n“不如就用抽签来决定吧~”\n在下方用手机截图 动图，即可获取与小精灵的旅行关键词～"
+          }
+        ],
+        "images": [],
+        "videos": [],
+        "links": [],
+        "text": "“小精灵的旅行团，现在出发！”\n“等等，目的地还没定呢！”\n“不如就用抽签来决定吧~”\n在下方用手机截图 动图，即可获取与小精灵的旅行关键词～"
+      }
+    ],
+    "weather": {
+      "text": "今日无碎片降落",
+      "images": [
+        "https://skydaily.nankki.com/history/media/786738d123af1a8767665d93.webp"
+      ]
+    },
+    "calendar": {
+      "images": [
+        "https://skydaily.nankki.com/history/media/cbc457ccd8e6e840c0a61520.webp"
+      ]
+    },
+    "candles": [
+      {
+        "keyword": "大蜡烛",
+        "title": "每日大蜡烛位置",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~"
+          },
+          {
+            "label": "位置分布参考",
+            "text": "大蜡烛堆攻略"
+          },
+          {
+            "label": "小精灵温馨提示",
+            "text": "4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/c37d38160f147e9dc76df94f.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~\n位置分布参考：大蜡烛堆攻略\n小精灵温馨提示：\n4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+      }
+    ],
+    "seasonCandleMap": "霞谷"
+  },
+  "meta": {
+    "fetched_at": "2026-12-16T16:11:51.341Z",
+    "cached": false,
+    "stale": false
+  },
+  "errors": [
+    {
+      "section": "media",
+      "code": "image_unavailable"
+    }
+  ]
+}
