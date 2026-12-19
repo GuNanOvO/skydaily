@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "timezone": "Asia/Shanghai",
+  "data": {
+    "tasks": [
+      {
+        "number": 1,
+        "text": "与蝴蝶在蝴蝶平原中一起飞翔",
+        "keyword": "与蝴蝶在蝴蝶平原一起飞"
+      },
+      {
+        "number": 2,
+        "text": "在荧光小菇旁回复能量",
+        "keyword": "荧光小菇"
+      },
+      {
+        "number": 3,
+        "text": "向一位玩家招手",
+        "keyword": null
+      },
+      {
+        "number": 4,
+        "text": "帮助光之低语者",
+        "keyword": "光之低语者任务"
+      }
+    ],
+    "taskDetails": [
+      {
+        "keyword": "与蝴蝶在蝴蝶平原一起飞",
+        "title": "与蝴蝶在蝴蝶平原中一起飞翔",
+        "sections": [
+          {
+            "label": "位置",
+            "text": "云野－蝴蝶平原"
+          },
+          {
+            "label": "指引",
+            "text": "1、先前往云野大厅\n2、向前方一直飞穿过云层抵达蝴蝶平原\n3、在蝴蝶平原上与蝴蝶一起飞翔一段时间\n4、任务栏的进度条满后即可完成任务"
+          },
+          {
+            "label": "温馨提示",
+            "text": "1、需要同时满足在蝴蝶平原上、与蝴蝶一起飞翔这两个条件才会累计任务进度\n2、任务未完成可以尝试多飞一会哦~"
+          },
+          {
+            "label": "视频攻略",
+            "text": ""
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/1c4ad4c9eff7ba33ff302361.webp",
+          "https://skydaily.nankki.com/history/media/0e7038c448b550b111de946e.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "位置： 云野－蝴蝶平原\n指引：\n1、先前往云野大厅\n2、向前方一直飞穿过云层抵达蝴蝶平原\n3、在蝴蝶平原上与蝴蝶一起飞翔一段时间\n4、任务栏的进度条满后即可完成任务\n温馨提示 ：\n1、需要同时满足在蝴蝶平原上、与蝴蝶一起飞翔这两个条件才会累计任务进度\n2、任务未完成可以尝试多飞一会哦~\n视频攻略："
+      },
+      {
+        "keyword": "荧光小菇",
+        "title": "荧光小菇",
+        "sections": [
+          {
+            "label": "小贴士",
+            "text": "旅人们跳到荧光小菇上可补充能量\n(能量几乎消耗完时再跳上去会更容易完成每日任务 哦)"
+          },
+          {
+            "label": "地点",
+            "text": "荧光小菇 是生长在雨林的植物。"
+          },
+          {
+            "label": "特性",
+            "text": "荧光小菇 呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/147bcbe5c9be71e5ae7b40c8.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "小贴士： 旅人们跳到荧光小菇上可补充能量\n(能量几乎消耗完时再跳上去会更容易完成每日任务 哦)\n地点： 荧光小菇 是生长在雨林的植物。\n特性： 荧光小菇 呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。"
+      },
+      {
+        "keyword": "光之低语者任务",
+        "title": "每日任务－帮助光之低语者",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "请旅人先查看接到的任务名称，然后在下方选择对应指南\n在风行网道找到光之低语者 ｜ 光之低语者在云顶浮石需要帮助"
+          },
+          {
+            "label": "小精灵提示",
+            "text": "1、若旅人从未收集过该先祖，任务会显示为：在风行网道找到光之低语者；\n2、若旅人之前已收集过该先祖，任务会显示为：光之低语者在云顶浮石需要帮助"
+          }
+        ],
+        "images": [],
+        "videos": [],
+        "links": [],
+        "text": "请旅人先查看接到的任务名称，然后在下方选择对应指南\n在风行网道找到光之低语者 ｜ 光之低语者在云顶浮石需要帮助\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在风行网道找到光之低语者；\n2、若旅人之前已收集过该先祖，任务会显示为：光之低语者在云顶浮石需要帮助",
+        "variants": [
+          {
+            "label": "在风行网道找到光之低语者",
+            "title": "在风行网道找到光之低语者",
+            "sections": [
+              {
+                "label": "先祖位置",
+                "text": "雨林·风行网道"
+              },
+              {
+                "label": "任务流程",
+                "text": "1、先前往风行网道找到并收集光之低语者先祖\n2、前往云野·云顶浮石\n3、到达云顶浮石后点击角色，跟随星光指引找到光之低语者\n3、与先祖交互领取任务\n4、站在飞船上启动飞船，等待飞船绕一圈即可完成任务"
+              },
+              {
+                "label": "图文指南",
+                "text": ""
+              }
+            ],
+            "images": [
+              "https://skydaily.nankki.com/history/media/93f424b04c3ac1c1fdff05f1.webp",
+              "https://skydaily.nankki.com/history/media/6c29d44566b949ce005af102.webp",
+              "https://skydaily.nankki.com/history/media/c3697565fe857350786bec1d.webp",
+              "https://skydaily.nankki.com/history/media/7288f876f317adeb67b8c249.webp",
+              "https://skydaily.nankki.com/history/media/82001463bff77ab170262554.webp",
+              "https://skydaily.nankki.com/history/media/0e37a1f32a9e49642917fa69.webp",
+              "https://skydaily.nankki.com/history/media/9dd19aa6eebf9aed2d8d39ec.webp"
+            ],
+            "videos": [],
+            "links": [],
+            "text": "先祖位置： 雨林·风行网道\n任务流程：\n1、先前往风行网道找到并收集光之低语者先祖\n2、前往云野·云顶浮石\n3、到达云顶浮石后点击角色，跟随星光指引找到光之低语者\n3、与先祖交互领取任务\n4、站在飞船上启动飞船，等待飞船绕一圈即可完成任务\n图文指南："
+          },
+          {
+            "label": "光之低语者在云顶浮石需要帮助",
+            "title": "光之低语者在云顶浮石需要帮助",
+            "sections": [
+              {
+                "label": "先祖位置",
+                "text": "云野·云顶浮石"
+              },
+              {
+                "label": "任务流程",
+                "text": "1、前往云野·云顶浮石\n2、到达云顶浮石后点击角色，跟随星光指引找到光之低语者\n3、与先祖交互领取任务\n4、站在飞船上启动飞船，等待飞船绕一圈即可完成任务"
+              },
+              {
+                "label": "图文指南",
+                "text": ""
+              }
+            ],
+            "images": [
+              "https://skydaily.nankki.com/history/media/7288f876f317adeb67b8c249.webp",
+              "https://skydaily.nankki.com/history/media/82001463bff77ab170262554.webp",
+              "https://skydaily.nankki.com/history/media/0e37a1f32a9e49642917fa69.webp",
+              "https://skydaily.nankki.com/history/media/9dd19aa6eebf9aed2d8d39ec.webp"
+            ],
+            "videos": [],
+            "links": [],
+            "text": "先祖位置： 云野·云顶浮石\n任务流程：\n1、前往云野·云顶浮石\n2、到达云顶浮石后点击角色，跟随星光指引找到光之低语者\n3、与先祖交互领取任务\n4、站在飞船上启动飞船，等待飞船绕一圈即可完成任务\n图文指南："
+          }
+        ]
+      },
+      {
+        "keyword": "季节蜡烛探索指南",
+        "title": "季节蜡烛探索指南",
+        "sections": [],
+        "images": [],
+        "videos": [],
+        "links": [
+          "https://h5.ds.163.com/v1/6ad585a083a764003172a423/"
+        ],
+        "text": ""
+      },
+      {
+        "keyword": "小精灵的旅行",
+        "title": "下一站？小精灵也不知道！",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "“小精灵的旅行团，现在出发！”\n“等等，目的地还没定呢！”\n“不如就用抽签来决定吧~”\n在下方用手机截图 动图，即可获取与小精灵的旅行关键词～"
+          }
+        ],
+        "images": [],
+        "videos": [],
+        "links": [],
+        "text": "“小精灵的旅行团，现在出发！”\n“等等，目的地还没定呢！”\n“不如就用抽签来决定吧~”\n在下方用手机截图 动图，即可获取与小精灵的旅行关键词～"
+      }
+    ],
+    "weather": {
+      "text": "今日将会有灼热碎片坠落在雪隐峰",
+      "images": [
+        "https://skydaily.nankki.com/history/media/3f79d6c68d36852f80d2bbed.webp",
+        "https://skydaily.nankki.com/history/media/ab76bc316b3edc272ea21c36.webp",
+        "https://skydaily.nankki.com/history/media/2465048759cf97f69d9ab3f8.webp",
+        "https://skydaily.nankki.com/history/media/3ea875d9832d76815ca9e3bd.webp",
+        "https://skydaily.nankki.com/history/media/400ab1e0ef8bdff590f16d7a.webp",
+        "https://skydaily.nankki.com/history/media/967c499969eb5dba2482c23e.webp"
+      ]
+    },
+    "calendar": {
+      "images": [
+        "https://skydaily.nankki.com/history/media/b110568e514ea4a336f75c08.webp"
+      ]
+    },
+    "candles": [
+      {
+        "keyword": "大蜡烛",
+        "title": "每日大蜡烛位置",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~"
+          },
+          {
+            "label": "位置分布参考",
+            "text": "大蜡烛堆攻略"
+          },
+          {
+            "label": "小精灵温馨提示",
+            "text": "4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/c37d38160f147e9dc76df94f.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~\n位置分布参考：大蜡烛堆攻略\n小精灵温馨提示：\n4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+      }
+    ],
+    "seasonCandleMap": "云野"
+  },
+  "meta": {
+    "fetched_at": "2026-12-19T16:11:15.456Z",
+    "cached": false,
+    "stale": false
+  },
+  "errors": [
+    {
+      "section": "media",
+      "code": "image_unavailable"
+    }
+  ]
+}
