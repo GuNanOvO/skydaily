@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "timezone": "Asia/Shanghai",
+  "data": {
+    "tasks": [
+      {
+        "number": 1,
+        "text": "在霞光城上层冥想",
+        "keyword": "霞光城上层冥想"
+      },
+      {
+        "number": 2,
+        "text": "在荧光小菇旁回复能量",
+        "keyword": "荧光小菇"
+      },
+      {
+        "number": 3,
+        "text": "点亮一位玩家",
+        "keyword": null
+      },
+      {
+        "number": 4,
+        "text": "帮助鸣谢收藏家",
+        "keyword": "鸣谢收藏家任务"
+      }
+    ],
+    "taskDetails": [
+      {
+        "keyword": "霞光城上层冥想",
+        "title": "每日任务－在霞光城上层冥想",
+        "sections": [
+          {
+            "label": "任务",
+            "text": "在霞光城上层冥想"
+          },
+          {
+            "label": "位置",
+            "text": "霞光城－飞行赛道入口前的平台"
+          },
+          {
+            "label": "步骤",
+            "text": "通过霞谷溜冰场左侧的入口进入霞光城，在飞行赛道入口前的平台上即可看到"
+          },
+          {
+            "label": "视频指引",
+            "text": ""
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/d908173baa71ba53d0830334.webp",
+          "https://skydaily.nankki.com/history/media/3497a83cde98b7736ec061e3.webp",
+          "https://skydaily.nankki.com/history/media/01df087b8a0c230a661c7bd2.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "任务： 在霞光城上层冥想\n位置： 霞光城－飞行赛道入口前的平台\n步骤： 通过霞谷溜冰场左侧的入口进入霞光城，在飞行赛道入口前的平台上即可看到\n视频指引："
+      },
+      {
+        "keyword": "荧光小菇",
+        "title": "荧光小菇",
+        "sections": [
+          {
+            "label": "小贴士",
+            "text": "旅人们跳到荧光小菇上可补充能量\n(能量几乎消耗完时再跳上去会更容易完成每日任务 哦)"
+          },
+          {
+            "label": "地点",
+            "text": "荧光小菇 是生长在雨林的植物。"
+          },
+          {
+            "label": "特性",
+            "text": "荧光小菇 呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/147bcbe5c9be71e5ae7b40c8.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "小贴士： 旅人们跳到荧光小菇上可补充能量\n(能量几乎消耗完时再跳上去会更容易完成每日任务 哦)\n地点： 荧光小菇 是生长在雨林的植物。\n特性： 荧光小菇 呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。"
+      },
+      {
+        "keyword": "鸣谢收藏家任务",
+        "title": "每日任务－帮助鸣谢收藏家",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "请旅人先查看接到的任务名称，然后在下方选择对应指南\n在圣岛找到鸣谢收藏家 ｜ 鸣谢收藏家在云巢需要帮助"
+          },
+          {
+            "label": "小精灵提示",
+            "text": "1、若旅人从未收集过该先祖，任务会显示为：在圣岛找到鸣谢收藏家 ；\n2、若旅人之前已收集过该先祖，任务会显示为：鸣谢收藏家在云巢需要帮助 。"
+          }
+        ],
+        "images": [],
+        "videos": [],
+        "links": [],
+        "text": "请旅人先查看接到的任务名称，然后在下方选择对应指南\n在圣岛找到鸣谢收藏家 ｜ 鸣谢收藏家在云巢需要帮助\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在圣岛找到鸣谢收藏家 ；\n2、若旅人之前已收集过该先祖，任务会显示为：鸣谢收藏家在云巢需要帮助 。",
+        "variants": [
+          {
+            "label": "在圣岛找到鸣谢收藏家",
+            "title": "在圣岛找到鸣谢收藏家",
+            "sections": [
+              {
+                "label": "先祖位置",
+                "text": "云野·圣岛"
+              },
+              {
+                "label": "任务流程",
+                "text": "1、先前往圣岛找到并收集鸣谢收藏家先祖\n2、接着前往云巢\n3、在云巢找到冥想之地\n4、找到鸣谢收藏家先祖，并在旁边的桌子坐下\n5、坐下后点击喝茶，即可完成任务"
+              },
+              {
+                "label": "图片流程",
+                "text": ""
+              }
+            ],
+            "images": [
+              "https://skydaily.nankki.com/history/media/8fea5212e88e6d619d049381.webp"
+            ],
+            "videos": [],
+            "links": [],
+            "text": "先祖位置： 云野·圣岛\n任务流程：\n1、先前往圣岛找到并收集鸣谢收藏家先祖\n2、接着前往云巢\n3、在云巢找到冥想之地\n4、找到鸣谢收藏家先祖，并在旁边的桌子坐下\n5、坐下后点击喝茶，即可完成任务\n图片流程："
+          },
+          {
+            "label": "鸣谢收藏家在云巢需要帮助",
+            "title": "鸣谢收藏家在云巢需要帮助",
+            "sections": [
+              {
+                "label": "先祖位置",
+                "text": "云巢·冥想之地"
+              },
+              {
+                "label": "任务流程",
+                "text": "1、在云巢找到冥想之地\n2、找到鸣谢收藏家先祖，并在旁边的桌子坐下\n3、坐下后点击喝茶，即可完成任务"
+              },
+              {
+                "label": "图片流程",
+                "text": ""
+              }
+            ],
+            "images": [
+              "https://skydaily.nankki.com/history/media/00e1a1d909ecbcd1a29225f0.webp"
+            ],
+            "videos": [],
+            "links": [],
+            "text": "先祖位置： 云巢·冥想之地\n任务流程：\n1、在云巢找到冥想之地\n2、找到鸣谢收藏家先祖，并在旁边的桌子坐下\n3、坐下后点击喝茶，即可完成任务\n图片流程："
+          }
+        ]
+      },
+      {
+        "keyword": "季节蜡烛探索指南",
+        "title": "季节蜡烛探索指南",
+        "sections": [],
+        "images": [],
+        "videos": [],
+        "links": [
+          "https://h5.ds.163.com/v1/6ad585a083a764003172a423/"
+        ],
+        "text": ""
+      },
+      {
+        "keyword": "圣诞派对-寻路",
+        "title": "小精灵的圣诞派对",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "亲爱的旅人们，宴会节到啦！\n小精灵在宴会村准备了派对并留下一个礼物盒作路标\n顺着它就能找到我，不见不散～"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/63e00d3e9c30959ab5eb2759.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "亲爱的旅人们，宴会节到啦！\n小精灵在宴会村准备了派对并留下一个礼物盒作路标\n顺着它就能找到我，不见不散～"
+      }
+    ],
+    "weather": {
+      "text": "今日将会有灼热碎片坠落在星光沙漠一隅",
+      "images": [
+        "https://skydaily.nankki.com/history/media/836042c83214451b67bd74d4.webp",
+        "https://skydaily.nankki.com/history/media/db95520b926aed1525f5ee34.webp",
+        "https://skydaily.nankki.com/history/media/defbe5f0978d77a3c3da2415.webp",
+        "https://skydaily.nankki.com/history/media/3aac008fc33c8322f34a3721.webp"
+      ]
+    },
+    "calendar": {
+      "images": [
+        "https://skydaily.nankki.com/history/media/b110568e514ea4a336f75c08.webp"
+      ]
+    },
+    "candles": [
+      {
+        "keyword": "大蜡烛",
+        "title": "每日大蜡烛位置",
+        "sections": [
+          {
+            "label": "简介",
+            "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~"
+          },
+          {
+            "label": "位置分布参考",
+            "text": "大蜡烛堆攻略"
+          },
+          {
+            "label": "小精灵温馨提示",
+            "text": "4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+          }
+        ],
+        "images": [
+          "https://skydaily.nankki.com/history/media/c37d38160f147e9dc76df94f.webp"
+        ],
+        "videos": [],
+        "links": [],
+        "text": "在遇境/云巢里传送门门口处，若有两根小蜡烛在两边，即表示对应的地图里会有大蜡烛堆~\n位置分布参考：大蜡烛堆攻略\n小精灵温馨提示：\n4月29日 ~ 5月5日\n天空王国各地将出现多簇蜡烛堆"
+      }
+    ],
+    "seasonCandleMap": "霞谷"
+  },
+  "meta": {
+    "fetched_at": "2026-12-26T16:03:23.225Z",
+    "cached": false,
+    "stale": false
+  },
+  "errors": []
+}
