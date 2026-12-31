@@ -1,4 +1,4 @@
-[![光遇每日任务 · 2026-12-31](https://skydaily.nankki.com/preview/daily.webp?v=2026-12-31-2f1dacf293d8a7d8)](https://skydaily.nankki.com/)
+[![光遇每日任务 · 2027-01-01](https://skydaily.nankki.com/preview/daily.webp?v=2027-01-01-294b9556e60d0145)](https://skydaily.nankki.com/)
 
 # 光遇每日任务
 
